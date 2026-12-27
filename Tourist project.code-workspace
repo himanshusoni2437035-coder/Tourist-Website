@@ -1,0 +1,20 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../link"
+		},
+		{
+			"path": "../Home Project"
+		},
+		{
+			"path": "../htmlclass"
+		},
+		{
+			"path": "../login"
+		}
+	],
+	"settings": {}
+}
